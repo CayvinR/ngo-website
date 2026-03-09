@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nourish the Future | Contact Us</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  </head>
+
+  <body>
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">🌱 Nourish the Future</a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+
+      <!-- PAGE BANNER -->
+      <section class="page-banner banner--contact">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you — reach out any time.</p>
+      </section>
+
+
+      <!-- ========== CONTACT DETAILS CARDS ========== -->
+      <section class="contact-details-section container">
+        <h2 class="section-title-center">Get In Touch</h2>
+        <p class="section-subtitle">
+          Whether you want to donate, volunteer, partner with us, or simply
+          learn more — we are here to help.
+        </p>
+
+        <div class="contact-cards">
+
+          <div class="contact-card">
+            <div class="contact-card-icon">📍</div>
+            <h3>Visit Us</h3>
+            <p>123 Hope Street</p>
+            <p>Khayelitsha, Cape Town</p>
+            <p>Western Cape, 7784</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">📞</div>
+            <h3>Call Us</h3>
+            <p>
+              <a href="tel:+27210000000">+27 21 000 0000</a>
+            </p>
+            <p>Monday – Friday</p>
+            <p>8:00am – 4:30pm</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">✉️</div>
+            <h3>Email Us</h3>
+            <p>
+              <a href="mailto:info@nourishthefuture.org">
+                info@nourishthefuture.org
+              </a>
+            </p>
+            <p>
+              <a href="mailto:donations@nourishthefuture.org">
+                donations@nourishthefuture.org
+              </a>
+            </p>
+            <p>We reply within 2 business days</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">📱</div>
+            <h3>Follow Us</h3>
+            <div class="social-links">
+              <a href="#" class="social-link social-link--fb">Facebook</a>
+              <a href="#" class="social-link social-link--ig">Instagram</a>
+              <a href="#" class="social-link social-link--tw">Twitter/X</a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ========== CONTACT FORM + MAP SECTION ========== -->
+      <section class="contact-main">
+        <div class="container contact-grid">
+
+          <!-- LEFT: Contact Form -->
+          <div class="contact-form-wrapper">
+            <h2>Send Us a Message</h2>
+            <p>
+              Fill in the form below and a member of our team will respond
+              within 2 working days.
+            </p>
+
+            <form id="contact-form" novalidate>
+
+              <!-- Full Name -->
+              <div class="form-group">
+                <label for="contact-name">Full Name *</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="e.g. Sipho Mokoena"
+                  autocomplete="name"
+                />
+                <span class="error-msg" id="name-error">
+                  Please enter your full name.
+                </span>
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="contact-email">Email Address *</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="e.g. sipho@email.com"
+                  autocomplete="email"
+                />
+                <span class="error-msg" id="email-error">
+                  Please enter a valid email address.
+                </span>
+              </div>
+
+              <!-- Phone (optional) -->
+              <div class="form-group">
+                <label for="contact-phone">Phone Number (Optional)</label>
+                <input
+                  type="tel"
+                  id="contact-phone"
+                  name="phone"
+                  placeholder="e.g. 082 000 0000"
+                  autocomplete="tel"
+                />
+              </div>
+
+              <!-- Reason for contact -->
+              <div class="form-group">
+                <label for="contact-reason">I Am Contacting About *</label>
+                <select id="contact-reason" name="reason">
+                  <option value="">-- Select a reason --</option>
+                  <option value="donation">Making a Donation</option>
+                  <option value="volunteer">Volunteering</option>
+                  <option value="corporate">Corporate Partnership</option>
+                  <option value="media">Media / Press Enquiry</option>
+                  <option value="food-parcel">Requesting a Food Parcel</option>
+                  <option value="general">General Enquiry</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="error-msg" id="reason-error">
+                  Please select a reason for contacting us.
+                </span>
+              </div>
+
+              <!-- Subject -->
+              <div class="form-group">
+                <label for="contact-subject">Subject *</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="e.g. Corporate sponsorship enquiry"
+                />
+                <span class="error-msg" id="subject-error">
+                  Please enter a subject.
+                </span>
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="contact-message">Message *</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  placeholder="Write your message here..."
+                ></textarea>
+                <span class="error-msg" id="message-error">
+                  Please enter your message.
+                </span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Send Message
+              </button>
+
+              <!-- Success message shown after valid submission -->
+              <div class="success-message" id="contact-success">
+                ✅ Thank you for your message! We will get back to you
+                within 2 working days.
+              </div>
+
+            </form>
+          </div>
+
+          <!-- RIGHT: Map + Office Hours -->
+          <div class="contact-side">
+
+            <!-- Map Placeholder -->
+            <!-- 
+              To embed a real Google Map:
+              1. Go to maps.google.com
+              2. Search your address
+              3. Click Share → Embed a map
+              4. Copy the <iframe> code and replace the div below
+            -->
+            <div class="map-placeholder">
+              <div class="map-placeholder-inner">
+                <span>🗺️</span>
+                <h4>Map Placeholder</h4>
+                <p>
+                  Replace this with a Google Maps embed.<br />
+                  See the comment in the HTML for instructions.
+                </p>
+                <p class="map-address">
+                  📍 123 Hope Street, Khayelitsha, Cape Town
+                </p>
+              </div>
+            </div>
+
+            <!-- Office Hours -->
+            <div class="office-hours">
+              <h3>🕐 Office Hours</h3>
+              <div class="hours-table">
+                <div class="hours-row">
+                  <span>Monday – Friday</span>
+                  <strong>8:00am – 4:30pm</strong>
+                </div>
+                <div class="hours-row">
+                  <span>Saturday</span>
+                  <strong>8:00am – 12:00pm</strong>
+                </div>
+                <div class="hours-row hours-row--closed">
+                  <span>Sunday</span>
+                  <strong>Closed</strong>
+                </div>
+                <div class="hours-row hours-row--closed">
+                  <span>Public Holidays</span>
+                  <strong>Closed</strong>
+                </div>
+              </div>
+              <p class="hours-note">
+                💡 For urgent queries outside office hours, email us at
+                <a href="mailto:info@nourishthefuture.org">
+                  info@nourishthefuture.org
+                </a>
+                and we will respond the next business day.
+              </p>
+            </div>
+
+            <!-- Quick Links Box -->
+            <div class="quick-contact-box">
+              <h3>Looking for Something Specific?</h3>
+              <ul class="quick-links-list">
+                <li>
+                  <a href="donate.html">💛 Make a Donation →</a>
+                </li>
+                <li>
+                  <a href="volunteer.html">🤝 Sign Up to Volunteer →</a>
+                </li>
+                <li>
+                  <a href="programs.html">🍽️ Learn About Our Programmes →</a>
+                </li>
+                <li>
+                  <a href="donate.html#how-to-donate">🏦 Bank Details for EFT →</a>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <h3>🌱 Nourish the Future</h3>
+          <p>Feeding hope and building brighter futures for children in need.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>📍 123 Hope Street, Cape Town, South Africa</p>
+          <p>📞 +27 21 000 0000</p>
+          <p>✉️ info@nourishthefuture.org</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Nourish the Future. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+  </body>
+</html>

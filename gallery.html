@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nourish the Future | Gallery</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  </head>
+
+  <body>
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">🌱 Nourish the Future</a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+
+      <!-- PAGE BANNER -->
+      <section class="page-banner banner--gallery">
+        <h1>Our Photo Gallery</h1>
+        <p>A glimpse into the lives we touch and the work we do every day.</p>
+      </section>
+
+
+      <!-- ========== GALLERY INTRO ========== -->
+      <section class="gallery-intro container">
+        <p>
+          These photos capture real moments from our daily feeding programmes,
+          community events, volunteer days, and garden projects. Every image
+          represents a child fed, a family helped, and a community strengthened.
+        </p>
+        <p>
+          <em>
+            Note: All photos are used with the full consent of the individuals
+            and families pictured. Children's identities are protected in
+            accordance with our child safety policy.
+          </em>
+        </p>
+      </section>
+
+
+      <!-- ========== FILTER BUTTONS ========== -->
+      <section class="gallery-filter-section container">
+        <div class="filter-buttons" role="group" aria-label="Filter gallery by category">
+          <!--
+            data-filter="all" means show everything
+            data-filter="feeding" means show only items with data-category="feeding"
+            JavaScript reads these values to show/hide the correct cards
+          -->
+          <button class="filter-btn filter-btn--active" data-filter="all">
+            All Photos
+          </button>
+          <button class="filter-btn" data-filter="feeding">
+            🍽️ Feeding Programme
+          </button>
+          <button class="filter-btn" data-filter="volunteers">
+            🤝 Volunteers
+          </button>
+          <button class="filter-btn" data-filter="garden">
+            🌱 Garden Project
+          </button>
+          <button class="filter-btn" data-filter="events">
+            🎉 Events
+          </button>
+          <button class="filter-btn" data-filter="community">
+            👨‍👩‍👧 Community
+          </button>
+        </div>
+      </section>
+
+
+      <!-- ========== GALLERY GRID ========== -->
+      <section class="gallery-section container">
+
+        <!--
+          Each gallery-item has:
+          - data-category: used by the filter buttons
+          - data-title: shown in the lightbox caption
+          - data-index: used by the lightbox for prev/next navigation
+        -->
+
+        <div class="gallery-grid" id="gallery-grid">
+
+          <!-- Feeding Programme Images -->
+          <div class="gallery-item" data-category="feeding" data-index="0"
+               data-title="Children enjoying a warm meal at our Khayelitsha site">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/2e7d32/ffffff?text=Feeding+Programme+1"
+                   alt="Children enjoying a warm meal" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Feeding Programme</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="feeding" data-index="1"
+               data-title="Our kitchen team preparing daily meals for 350 children">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/388e3c/ffffff?text=Feeding+Programme+2"
+                   alt="Kitchen team preparing meals" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Feeding Programme</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="feeding" data-index="2"
+               data-title="Saturday meal distribution at the community hall">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/43a047/ffffff?text=Feeding+Programme+3"
+                   alt="Saturday meal distribution" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Feeding Programme</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Volunteer Images -->
+          <div class="gallery-item" data-category="volunteers" data-index="3"
+               data-title="Volunteers packing monthly food parcels">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/1565c0/ffffff?text=Volunteers+1"
+                   alt="Volunteers packing food parcels" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Volunteers</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="volunteers" data-index="4"
+               data-title="Corporate volunteer day with 40 participants">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/1976d2/ffffff?text=Volunteers+2"
+                   alt="Corporate volunteer day" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Volunteers</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="volunteers" data-index="5"
+               data-title="New volunteer orientation session">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/1e88e5/ffffff?text=Volunteers+3"
+                   alt="Volunteer orientation session" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Volunteers</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Garden Project Images -->
+          <div class="gallery-item" data-category="garden" data-index="6"
+               data-title="Our community garden at Spine Road Primary School">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/558b2f/ffffff?text=Garden+1"
+                   alt="Community garden at primary school" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Garden Project</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="garden" data-index="7"
+               data-title="Families learning organic gardening techniques">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/689f38/ffffff?text=Garden+2"
+                   alt="Families learning organic gardening" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Garden Project</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Events Images -->
+          <div class="gallery-item" data-category="events" data-index="8"
+               data-title="Annual fundraising gala dinner — raising R85,000">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/6a1b9a/ffffff?text=Events+1"
+                   alt="Annual fundraising gala dinner" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Events</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="events" data-index="9"
+               data-title="Community awareness walk, August 2024">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/7b1fa2/ffffff?text=Events+2"
+                   alt="Community awareness walk" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Events</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="events" data-index="10"
+               data-title="Children's Christmas party — 200 children attended">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/8e24aa/ffffff?text=Events+3"
+                   alt="Children's Christmas party" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Events</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Community Images -->
+          <div class="gallery-item" data-category="community" data-index="11"
+               data-title="Families collecting monthly food parcels">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/e65100/ffffff?text=Community+1"
+                   alt="Families collecting food parcels" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Community</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="community" data-index="12"
+               data-title="Community leaders meeting to plan next year's programmes">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/ef6c00/ffffff?text=Community+2"
+                   alt="Community leaders planning session" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Community</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="community" data-index="13"
+               data-title="Nutritional education workshop for parents">
+            <div class="gallery-img-wrap">
+              <img src="https://placehold.co/600x450/f57c00/ffffff?text=Community+3"
+                   alt="Nutritional education workshop" loading="lazy" />
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <p>Community</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Shown when a filter returns no results -->
+        <div class="gallery-empty" id="gallery-empty" style="display:none;">
+          <p>No photos found in this category yet. Check back soon!</p>
+        </div>
+
+      </section>
+
+
+      <!-- ========== LIGHTBOX ========== -->
+      <!--
+        The lightbox is hidden by default (display:none in CSS).
+        JavaScript adds the 'active' class to show it when an image is clicked.
+        Clicking the overlay, the close button, or pressing Escape closes it.
+      -->
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true"
+           aria-label="Image viewer">
+        <div class="lightbox-overlay" id="lightbox-overlay"></div>
+        <div class="lightbox-content">
+          <button class="lightbox-close" id="lightbox-close"
+                  aria-label="Close image viewer">✕</button>
+          <button class="lightbox-prev" id="lightbox-prev"
+                  aria-label="Previous image">&#8592;</button>
+          <div class="lightbox-img-wrap">
+            <img src="" alt="" id="lightbox-img" />
+          </div>
+          <button class="lightbox-next" id="lightbox-next"
+                  aria-label="Next image">&#8594;</button>
+        </div>
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+        <div class="lightbox-counter" id="lightbox-counter"></div>
+      </div>
+
+
+      <!-- ========== CTA STRIP ========== -->
+      <section class="cta-strip">
+        <div class="container cta-content">
+          <div class="cta-text">
+            <h2>Want to Be Part of These Moments?</h2>
+            <p>Join us as a volunteer or donor and help us create more stories worth sharing.</p>
+          </div>
+          <div class="cta-buttons">
+            <a href="volunteer.html" class="btn btn-secondary">Volunteer With Us</a>
+            <a href="donate.html" class="btn btn-outline-white">Donate Now</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <h3>🌱 Nourish the Future</h3>
+          <p>Feeding hope and building brighter futures for children in need.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>📍 123 Hope Street, Cape Town, South Africa</p>
+          <p>📞 +27 21 000 0000</p>
+          <p>✉️ info@nourishthefuture.org</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Nourish the Future. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+  </body>
+</html>
